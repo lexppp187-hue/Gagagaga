@@ -1,0 +1,19 @@
+{
+  "name": "tg-card-bot",
+  "version": "1.0.0",
+  "main": "dist/bot.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/bot.js",
+    "dev": "ts-node-dev --respawn --transpile-only src/bot.ts"
+  },
+  "dependencies": {
+    "telegraf": "^4.12.3",
+    "pg": "^8.11.0",
+    "dotenv": "^16.0.3"
+  },
+  "devDependencies": {
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.1.6"
+  }
+}
